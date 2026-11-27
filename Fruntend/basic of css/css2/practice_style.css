@@ -1,0 +1,17 @@
+*{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+h1{
+    color:#1b74e4;
+}
+#searchbtn{
+    background-color:black;
+    color:#fff;
+}
+.userbtn{
+    background-color:#1b74e4;
+    color:#fff;
+    padding: 0px;
+    border: 1px solid #1b1b1b;
+}

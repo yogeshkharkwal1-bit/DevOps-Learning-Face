@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#e8edf2">
+    <title>Directory — User Database</title>
+    <link rel="stylesheet" href="/css/users.css">
+</head>
+<body>
+    <main class="page-shell">
+        <header class="topbar">
+            <a class="brand" href="/">INDEX<span>®</span></a>
+            <a class="back-link" href="/">← BACK TO OVERVIEW</a>
+        </header>
+
+        <section class="page-heading">
+            <p class="eyebrow">DATABASE / DIRECTORY</p>
+            <div class="heading-row">
+                <h1>All users<span class="heading-period">.</span></h1>
+                <a class="add-button" href="/newuser"><span aria-hidden="true">＋</span> Add user</a>
+            </div>
+            <p class="subtitle">A complete list of the people in your database.</p>
+        </section>
+
+        <section class="table-card" aria-label="User directory">
+            <div class="table-meta">
+                <span>USER RECORDS</span>
+                <span>MANAGE YOUR DIRECTORY</span>
+            </div>
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">ID</th>
+                            <th scope="col">USERNAME</th>
+                            <th scope="col">EMAIL</th>
+                            <th scope="col">ACTIONS</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <% for (user of users ){ %>
+                            <tr>
+                                <td class="user-id"><%= user.id %></td>
+                                <td class="username"><%= user.username %></td>
+                                <td class="email"><%= user.email %></td>
+                                <td>
+                                    <div class="row-actions">
+                                        <form method="GET" action="/user/<%= user.id %>/edit">
+                                            <button class="edit-button" type="submit">Edit</button>
+                                        </form>
+                                        <form method="post" action="/user/<%=user.id%>?_method=delete">
+                                            <button class="delete-button" type="submit">Delete</button>
+                                        </form>
+                                    </div>
+                                </td>
+                            </tr>
+                        <% } %>
+                    </tbody>
+                </table>
+                <% if (users.length === 0) { %>
+                    <div class="empty-state">
+                        <span class="empty-mark" aria-hidden="true">＋</span>
+                        <h2>No users yet</h2>
+                        <p>Your directory is ready for its first record.</p>
+                        <a href="/newuser">Create a user <span aria-hidden="true">↗</span></a>
+                    </div>
+                <% } %>
+            </div>
+            <div class="table-footer"><span>END OF DIRECTORY</span><a href="/">RETURN HOME ↑</a></div>
+        </section>
+
+        <footer class="page-footer"><span>INDEX® / USERS</span><span>KEEP IT CLEAR.</span></footer>
+    </main>
+</body>
+</html>

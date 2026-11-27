@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fbf5f2">
+    <title>Edit your post · Huddle</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/css/edit.css">
+    <script src="/js/notifications.js" defer></script>
+</head>
+<body>
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="site-nav__inner">
+            <a href="/posts" class="site-nav__brand"><span class="brand-mark" aria-hidden="true">h</span> huddle</a>
+            <div class="site-nav__links">
+                <a href="/posts" class="site-nav__link"><span aria-hidden="true">⌂</span> Home</a>
+                <a href="/posts/new" class="site-nav__link site-nav__link--create"><span aria-hidden="true">＋</span> Create post</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content composer-page">
+        <a href="/posts" class="back-link"><span aria-hidden="true">←</span> Back to your feed</a>
+        <section class="composer-intro">
+            <div class="composer-intro__icon" aria-hidden="true">✎</div>
+            <p class="eyebrow">YOUR POST / EDIT</p>
+            <h1>Make it sound like you.</h1>
+            <p>Update your words before sharing them with everyone.</p>
+        </section>
+
+        <div class="edit-post__meta-card">
+            <div class="post__avatar edit-post__avatar" aria-hidden="true"><%= post.username ? post.username.trim().charAt(0).toUpperCase() : 'U' %></div>
+            <div class="edit-post__identity">
+                <span class="edit-post__label">POSTING AS</span>
+                <span class="edit-post__username"><%= post.username %></span>
+            </div>
+            <span class="edit-post__id">#<%= post.id.slice(0, 8) %></span>
+        </div>
+
+        <form method="post" action="/posts/<%= post.id %>?_method=PATCH" class="composer">
+            <div class="composer__main">
+                <div class="post__avatar composer__avatar" aria-hidden="true"><%= post.username ? post.username.trim().charAt(0).toUpperCase() : 'U' %></div>
+                <div class="composer__fields">
+                    <label for="edit-content" class="composer__label">Edit your post</label>
+                    <textarea id="edit-content" name="content" class="composer__textarea" required><%= post.content %></textarea>
+                    <p class="composer__hint">Your community is listening.</p>
+                </div>
+            </div>
+            <div class="composer__toolbar">
+                <a href="/posts" class="composer__cancel">Cancel</a>
+                <button type="submit" class="button button--primary composer__submit">Save changes <span aria-hidden="true">↗</span></button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>Made for sharing <span aria-hidden="true">·</span> Huddle community</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root { font-family: 'Manrope', Arial, sans-serif; color: #302923; background: #f0e9e2; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+body { min-width: 320px; min-height: 100vh; margin: 0; background-color: #f0e9e2; background-image: linear-gradient(135deg, rgba(150, 91, 64, .07) 25%, transparent 25%), linear-gradient(225deg, rgba(150, 91, 64, .07) 25%, transparent 25%), linear-gradient(45deg, rgba(150, 91, 64, .07) 25%, transparent 25%), linear-gradient(315deg, rgba(150, 91, 64, .07) 25%, #f0e9e2 25%); background-position: 18px 0, 18px 0, 0 0, 0 0; background-size: 36px 36px; background-repeat: repeat; }
+a { color: inherit; text-decoration: none; }
+.edit-layout { width: min(100% - 48px, 1000px); margin: 0 auto; }
+.topbar { height: 78px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #d0c0b2; }
+.brand { font-size: 20px; font-weight: 800; letter-spacing: -.08em; }
+.brand span { margin-left: 3px; color: #bd5939; font-family: 'DM Mono', monospace; font-size: 10px; vertical-align: top; }
+.back-link, .eyebrow, label, .page-footer { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .1em; }
+.back-link { color: #78695e; }
+.back-link:hover, .cancel-link:hover { color: #b84f32; }
+.edit-intro { padding: 56px 0 30px; }
+.eyebrow { margin: 0; color: #89786b; }
+.edit-intro h1 { margin: 14px 0 13px; font-size: clamp(55px, 9vw, 86px); line-height: .94; letter-spacing: -.085em; }
+.edit-intro h1 span { color: #b84f32; }
+.intro-copy { max-width: 365px; margin: 0; color: #74675d; font-size: 14px; line-height: 1.7; }
+.edit-card { max-width: 590px; padding: 28px 32px 22px; background: #fffdf9; border: 1px solid #dfd3c9; box-shadow: 8px 8px 0 #e3d5ca; }
+.record-label { display: flex; align-items: center; gap: 14px; padding-bottom: 23px; border-bottom: 1px solid #ebe2da; }
+.record-icon { width: 45px; height: 45px; display: grid; place-items: center; color: #fffaf4; background: #b84f32; font-size: 20px; font-weight: 700; }
+.record-label .eyebrow { font-size: 9px; }
+.record-label h2 { margin: 5px 0 0; font-size: 19px; letter-spacing: -.04em; }
+form { display: grid; padding-top: 23px; }
+label { margin: 0 0 8px; color: #78695e; font-size: 9px; }
+input { width: 100%; height: 48px; margin: 0 0 21px; padding: 0 13px; color: #302923; background: #fbf8f3; border: 1px solid #d8cbc0; border-radius: 0; font: inherit; font-size: 13px; }
+input::placeholder { color: #a4968b; }
+input:focus { outline: 2px solid #b84f32; outline-offset: 2px; }
+.form-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 3px; }
+.cancel-link { color: #78695e; font-size: 12px; }
+.form-actions button { padding: 13px 17px; color: #fffaf4; background: #302923; border: 0; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; transition: background .2s ease; }
+.form-actions button:hover { background: #b84f32; }
+.form-actions button span { margin-left: 10px; }
+.privacy-note { margin: 20px 0 0; color: #8a7d71; font-size: 11px; }
+.privacy-note span { margin-right: 6px; color: #b84f32; font-size: 8px; }
+.page-footer { display: flex; justify-content: space-between; padding: 28px 0 22px; color: #89786b; }
+
+@media (max-width: 600px) {
+    .edit-layout { width: min(100% - 32px, 1000px); }
+    .topbar { height: 64px; }
+    .edit-intro { padding: 45px 0 25px; }
+    .edit-card { padding: 22px 20px 19px; }
+    .page-footer { font-size: 8px; }
+}

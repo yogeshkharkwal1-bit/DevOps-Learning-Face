@@ -1,0 +1,43 @@
+.div1{
+    height:"200px";
+    margin-top:10;
+    border: 1px solid black;
+    border-radius: 5px;
+    border-width: 2px;
+    border-style: soled;
+    padding:5px;
+
+}
+
+.div2{
+    height:"300px";
+    margin-top:20px;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 5px;
+    padding:5px;
+
+
+}
+button{
+    background-color:blue;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+    margin-top:25px;
+}
+#heading{
+    color:rgb(236, 103, 125);
+    font-size:50px;
+    margin-left:200px;
+    margin-bottom:10px;
+    display: inline-block;
+    padding:0px;
+    
+}
+/* #inline elements per margin left or right per kaam kerti he bs  */
+#span1{
+    border-color:pink;  
+    border:2px;  
+    margin:50px 20px 200px 20px;
+}

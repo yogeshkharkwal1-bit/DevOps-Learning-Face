@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f5fb">
+    <title>Create a post · Huddle</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/css/new.css">
+    <script src="/js/notifications.js" defer></script>
+</head>
+<body>
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="site-nav__inner">
+            <a href="/posts" class="site-nav__brand"><span class="brand-mark" aria-hidden="true">h</span> huddle</a>
+            <div class="site-nav__links">
+                <a href="/posts" class="site-nav__link"><span aria-hidden="true">⌂</span> Home</a>
+                <a href="/posts/new" class="site-nav__link site-nav__link--create" aria-current="page"><span aria-hidden="true">＋</span> Create post</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content composer-page">
+        <a href="/posts" class="back-link"><span aria-hidden="true">←</span> Back to your feed</a>
+        <section class="composer-intro">
+            <div class="composer-intro__icon" aria-hidden="true">✳</div>
+            <p class="eyebrow">START A CONVERSATION</p>
+            <h1>What's on your mind?</h1>
+            <p>Share a little something with your community.</p>
+        </section>
+
+        <form method="post" action="/posts" class="composer">
+            <div class="composer__main">
+                <div class="post__avatar composer__avatar" aria-hidden="true">+</div>
+                <div class="composer__fields">
+                    <label for="new-username" class="composer__label">Your username</label>
+                    <input id="new-username" class="composer__input" placeholder="Your name" name="username" autocomplete="username" required>
+                    <label for="new-content" class="composer__label">Your post</label>
+                    <textarea id="new-content" class="composer__textarea" placeholder="Write something worth sharing..." name="content" required></textarea>
+                    <p class="composer__hint">Be kind. Be yourself. Share something real.</p>
+                </div>
+            </div>
+            <div class="composer__toolbar">
+                <a href="/posts" class="composer__cancel">Cancel</a>
+                <button type="submit" class="button button--primary composer__submit">Share post <span aria-hidden="true">↗</span></button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>Made for sharing <span aria-hidden="true">·</span> Huddle community</p>
+    </footer>
+</body>
+</html>

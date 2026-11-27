@@ -1,0 +1,52 @@
+form{
+    text-align: center;
+    background: rgb(230, 227, 227);
+    margin: 20px auto;
+    padding: 10px;
+    width: 30%;
+    border-radius: 10px; 
+    font-weight: 500;
+
+    h2 {
+        font-size:20px;
+        color:Blue;
+    }
+    h4 {
+        border-radius:10%;
+    }
+
+    .button{
+        button{
+        background-color:rgb(247, 125, 145);
+        color: white;
+        border-color: rgb(230,227,227);
+        padding:0%;
+        font-size:12px;
+
+        }
+        text-align: right;
+    }
+    .rating{
+        text-align: left;
+        font-size :12px;
+    }
+    .info{
+        input{
+            font-size:10px;
+        }
+        text-align: left;
+        font-size:12px;
+        font: 400;
+        line-height:normal;
+    }
+    .feedback{
+        textarea{
+            font-size:12px;
+        }
+        text-align: left;
+        font-size: 12px;
+        line-height: 2.5;
+
+    }
+
+}

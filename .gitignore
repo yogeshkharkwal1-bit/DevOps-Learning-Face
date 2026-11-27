@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Database credentials & sensitive config
+config/
+*.pem
+*.key
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+dist-ssr/
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tsbuildinfo
+
+# TypeScript
+*.tsbuildinfo

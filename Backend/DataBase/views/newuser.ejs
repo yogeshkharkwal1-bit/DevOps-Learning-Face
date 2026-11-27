@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ede9f4">
+    <title>New user — User Database</title>
+    <link rel="stylesheet" href="/css/newuser.css">
+</head>
+<body>
+    <main class="create-layout">
+        <header class="topbar">
+            <a class="brand" href="/">INDEX<span>®</span></a>
+            <a class="back-link" href="/user">← ALL USERS</a>
+        </header>
+
+        <section class="create-intro">
+            <p class="eyebrow">DATABASE / NEW RECORD</p>
+            <h1>A new face<br><span>in the index.</span></h1>
+            <p class="intro-copy">Add a person to your directory. Keep the details accurate and simple.</p>
+        </section>
+
+        <section class="create-card">
+            <div class="card-heading">
+                <span class="step-mark">01</span>
+                <div>
+                    <p class="eyebrow">USER DETAILS</p>
+                    <h2>Start with the basics</h2>
+                </div>
+            </div>
+            <form method="post" action="/newdata">
+                <label for="username">USERNAME</label>
+                <input id="username" type="text" name="username" placeholder="e.g. alexmorgan" autocomplete="username" required>
+
+                <label for="email">EMAIL ADDRESS</label>
+                <input id="email" type="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+
+                <label for="password">PASSWORD</label>
+                <input id="password" type="password" name="password" placeholder="Create a password" autocomplete="new-password" required>
+
+                <div class="form-actions">
+                    <a href="/user" class="cancel-link">Cancel</a>
+                    <button type="submit">Create user <span aria-hidden="true">↗</span></button>
+                </div>
+            </form>
+            <p class="form-note"><span aria-hidden="true">✳</span> All fields are required to create a record.</p>
+        </section>
+
+        <footer class="page-footer"><span>INDEX® / NEW RECORD</span><span>MAKE ROOM FOR MORE.</span></footer>
+    </main>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f0e9e2">
+    <title>Edit user — User Database</title>
+    <link rel="stylesheet" href="/css/edit.css">
+</head>
+<body>
+    <main class="edit-layout">
+        <header class="topbar">
+            <a class="brand" href="/">INDEX<span>®</span></a>
+            <a class="back-link" href="/user">← ALL USERS</a>
+        </header>
+
+        <section class="edit-intro">
+            <p class="eyebrow">DATABASE / EDIT RECORD</p>
+            <h1>Make it<br><span>your own.</span></h1>
+            <p class="intro-copy">Update the username for this record. Your password confirms the change.</p>
+        </section>
+
+        <section class="edit-card">
+            <div class="record-label">
+                <span class="record-icon" aria-hidden="true"><%= user.username.charAt(0).toUpperCase() %></span>
+                <div>
+                    <p class="eyebrow">CURRENT USERNAME</p>
+                    <h2><%= user.username %></h2>
+                </div>
+            </div>
+            <form method="POST" action="/user/<%=user.id%>?_method=PATCH">
+                <label for="username">NEW USERNAME</label>
+                <input id="username" type="text" name="username" placeholder="Enter a new username" autocomplete="username" required>
+
+                <label for="password">CONFIRM YOUR PASSWORD</label>
+                <input id="password" type="password" name="password" placeholder="Enter your password" autocomplete="current-password" required>
+
+                <div class="form-actions">
+                    <a href="/user" class="cancel-link">Cancel</a>
+                    <button type="submit">Save changes <span aria-hidden="true">↗</span></button>
+                </div>
+            </form>
+            <p class="privacy-note"><span aria-hidden="true">●</span> Your password is only used to verify this update.</p>
+        </section>
+
+        <footer class="page-footer"><span>INDEX® / EDIT RECORD</span><span>DETAILS MATTER.</span></footer>
+    </main>
+</body>
+</html>

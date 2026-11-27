@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f8f5">
+    <title>Post · Huddle</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/css/show.css">
+    <script src="/js/notifications.js" defer></script>
+</head>
+<body>
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="site-nav__inner">
+            <a href="/posts" class="site-nav__brand"><span class="brand-mark" aria-hidden="true">h</span> huddle</a>
+            <div class="site-nav__links">
+                <a href="/posts" class="site-nav__link"><span aria-hidden="true">⌂</span> Home</a>
+                <a href="/posts/new" class="site-nav__link site-nav__link--create"><span aria-hidden="true">＋</span> Create post</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content detail-page">
+        <a href="/posts" class="back-link"><span aria-hidden="true">←</span> Back to your feed</a>
+        <div class="detail-heading">
+            <span class="detail-heading__mark" aria-hidden="true">“</span>
+            <div>
+                <p class="eyebrow">COMMUNITY / POST</p>
+                <h1>A thought shared</h1>
+            </div>
+        </div>
+
+        <article class="post single-post__panel">
+            <header class="single-post__author">
+                <div class="post__avatar single-post__avatar" aria-hidden="true"><%= post.username ? post.username.trim().charAt(0).toUpperCase() : 'U' %></div>
+                <div class="single-post__author-details">
+                    <h2 class="user single-post__username"><%= post.username %></h2>
+                    <p class="single-post__author-subtitle">@<%= post.username.trim().replace(/\s+/g, '').toLowerCase() %></p>
+                </div>
+                <span class="author-badge">COMMUNITY MEMBER</span>
+            </header>
+            <p class="content single-post__content"><%= post.content %></p>
+            <footer class="single-post__footer">
+                <span><span aria-hidden="true">◉</span> Huddle community</span>
+                <span>POST · <%= post.id.slice(0, 8) %></span>
+            </footer>
+            <div class="detail-actions">
+                <a href="/posts/<%= post.id %>/edit" class="button button--soft">Edit post <span aria-hidden="true">✎</span></a>
+                <form method="post" action="/posts/<%= post.id %>?_method=DELETE">
+                    <button class="button button--danger-soft" type="submit">Delete post <span aria-hidden="true">⌫</span></button>
+                </form>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>Made for sharing <span aria-hidden="true">·</span> Huddle community</p>
+    </footer>
+</body>
+</html>

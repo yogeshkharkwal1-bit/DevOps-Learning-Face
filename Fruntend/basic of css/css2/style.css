@@ -1,0 +1,89 @@
+/* *{
+text-align:center;
+} */
+h1{
+    color:#b92b27;
+}
+#signup{
+    background-color:#ec466f;
+    color:#fff;
+}
+
+#login{
+    background-color:rgb(72, 96, 233);
+    color:#f5f1f1;
+}
+
+.upvote{
+    background-color:rgb(221, 97, 134);
+    color:#e6e7e8;
+}
+/* parent child  */
+.post a{
+    color:rgb(10, 10, 10);
+    background-color:#f5f1f1;
+    font-size: 12px;
+    font-family: 'Comic Sans MS', 'Brush Script MT', cursive;
+}
+a {
+  text-decoration-line: none;
+}
+/* upvote class ke baad ane vale sare button  */
+.upvote+button{
+    background-color:rgb(72, 96, 233);
+    color:#e6e7e8;
+
+}
+/* siblings  */
+p+h3{
+    font-size: 15px;
+    font-family:none;
+}
+input[type="text"]{
+    color:black
+}
+input[type="password"]{
+    color:rgb(247, 10, 10)
+}
+
+#mmyid  p{
+    color:green;
+}
+/* effect if we touch the button  */
+button:hover{
+    background-color:green;
+    color:#e6eaee;
+}
+/* change after press the button */
+button:active{
+    background-color:rgb(229, 230, 235);
+    color:#0c0c0c;
+}
+
+/* for checkbox or radio butons  */
+input[id="cancle"]:checked+label{
+    background-color:rgb(8, 8, 8);
+    color:white;
+
+}
+input[id="conform"]:checked+label{
+    background-color:black;
+    color:white;
+    font-family:none;
+
+}
+
+/* if we want to highlight something 
+.post:nth-of-type(2){
+    background-color:black;
+} */
+
+h1::first-letter {
+    color:rgba(7, 233, 63, 0.884);
+}
+
+/* after select what happen  */
+*::selection{
+    background-color:rgb(217, 248, 76);
+    color:white;
+}

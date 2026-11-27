@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Home · Huddle</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/css/index.css">
+    <script src="/js/notifications.js" defer></script>
+</head>
+<body>
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="site-nav__inner">
+            <a href="/posts" class="site-nav__brand"><span class="brand-mark" aria-hidden="true">h</span> huddle</a>
+            <div class="site-nav__links">
+                <a href="/posts" class="site-nav__link" aria-current="page"><span aria-hidden="true">⌂</span> Home</a>
+                <a href="/posts/new" class="site-nav__link site-nav__link--create"><span aria-hidden="true">＋</span> Create post</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content feed-page">
+        <aside class="feed-intro">
+            <p class="feed-intro__eyebrow">YOUR COMMUNITY, YOUR SPACE</p>
+            <h1>Your feed</h1>
+            <p>Little updates, big ideas. See what everyone is sharing.</p>
+        </aside>
+
+        <section class="feed" aria-label="Community posts">
+            <% for (post of posts) { %>
+                <article class="post feed__item">
+                    <div class="post__avatar" aria-hidden="true"><%= post.username ? post.username.trim().charAt(0).toUpperCase() : 'U' %></div>
+                    <div class="post__body">
+                        <div class="post__header">
+                            <div class="post__identity">
+                                <h2 class="user post__username"><%= post.username %></h2>
+                                <span class="post__handle">@<%= post.username.trim().replace(/\s+/g, '').toLowerCase() %></span>
+                            </div>
+                            <span class="post__meta">POST · <%= post.id.slice(0, 6) %></span>
+                        </div>
+                        <p class="content post__content"><%= post.content %></p>
+                        <div class="post__actions">
+                            <a href="/posts/<%= post.id %>" class="post__action-link"><span aria-hidden="true">◉</span> View</a>
+                            <a href="/posts/<%= post.id %>/edit" class="post__action-link"><span aria-hidden="true">✎</span> Edit</a>
+                            <form method="post" action="/posts/<%= post.id %>?_method=DELETE" class="post__delete-form">
+                                <button type="submit" class="post__delete-btn"><span aria-hidden="true">⌫</span> Delete</button>
+                            </form>
+                        </div>
+                    </div>
+                </article>
+            <% } %>
+            <% if (posts.length === 0) { %>
+                <div class="feed__empty">
+                    <span class="feed__empty-mark" aria-hidden="true">✳</span>
+                    <h2>Your feed starts here</h2>
+                    <p>Share a thought and start the conversation.</p>
+                    <a href="/posts/new" class="button button--primary">Write a post <span aria-hidden="true">↗</span></a>
+                </div>
+            <% } %>
+        </section>
+
+        <div class="feed__create">
+            <span>Got something on your mind?</span>
+            <a href="/posts/new" class="button button--primary">Create a post <span aria-hidden="true">＋</span></a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Made for sharing <span aria-hidden="true">·</span> Huddle community</p>
+    </footer>
+</body>
+</html>

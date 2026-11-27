@@ -1,0 +1,51 @@
+div{
+    height:100px;
+    width:100px;
+    background-color: yellow;
+    margin:5px;
+    padding:5px;
+    display: inline-block;
+    text-align:center;
+}
+/* static position */
+#static{
+    background-color: red;
+    position:static;
+    top:100px;
+    left:100px;
+
+}
+/* section ke hisab se positon change hoti he  */
+/* relative position  */ 
+#relative{
+    background-color: rgb(210, 38, 133);
+    position:relative;
+    /* opsets */
+    top:100px;
+    left:100px;
+
+}
+/* position fixed nhi rehti kisi 3rd item kelie */
+/* pure page ke hisab se position change hoti he  */
+#absolute{
+    background-color: rgb(96, 13, 190);
+    position:absolute;
+    /* opsets */
+    top:100px;
+    left:100px;
+
+}
+#fixed{
+    background-color:white;
+    position:fixed;
+    /* opsets */
+    top:100px;
+    left:5px;
+    width:50px;
+    height:100px;
+
+}
+footer{
+    margin-top:5px;
+    padding-left:100px;
+}

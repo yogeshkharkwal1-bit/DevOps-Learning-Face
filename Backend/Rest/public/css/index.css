@@ -1,0 +1,10 @@
+:root {
+  --bg: #16171d;;
+  --accent: #6558d3;
+  --accent-dark: #5548c2;
+  --accent-soft: #f0efff;
+}
+
+.feed-page {
+  padding-top: 34px;
+}

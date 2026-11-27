@@ -1,0 +1,67 @@
+/* opacity elements ki visibility ko control krti he  */
+/* alpha value sirf color ki visibility ko control krta he  */
+#pera{
+    height:248px;
+    width:300px;
+    background-color:rgba(60, 168, 227, 0.9);
+    opacity:0.7;
+    padding-left:40px;
+    padding-top:30px;
+    padding-right:30px;
+    text-align: center;
+    margin:5px;
+    
+}
+
+#yes{
+    background-color:rgb(244, 109, 131);
+    padding-left:20px;
+    padding-right:20px;
+    padding-top:5px;
+    padding-bottom:5px;
+    border-radius:8px;
+    border:none;
+}
+#no{
+    text-align: center;
+    margin-top: 20px;
+    background-color:rgb(77, 85, 234);
+    padding-left:25px;
+    padding-right:20px;
+    padding-top:5px;
+    padding-bottom:5px;
+    border-radius:8px;
+    border:none;
+    transition:margin 0.3s;
+}
+#no:hover{
+    margin:200px;
+
+}
+
+#hl{
+    margin: 0 auto;
+    background-color: darkcyan;
+    /* display:inline-block; */
+    height:25px;
+    width:150px;
+    text-align: center;
+    color:white;
+    padding-top:2px;
+    transition:1s;
+    box-shadow: 2px 2px 8px rgb(59, 59, 56);
+
+}
+
+/* transform properties and shadow  */
+#hl:hover{
+    background-color: rgb(220, 118, 135);
+    transform:rotate(90deg);
+    box-shadow: 2px 2px 8px rgb(59, 59, 56);
+
+}
+
+#pera{
+    background-image:url(bg.jpg);
+    background-size:contain;
+}

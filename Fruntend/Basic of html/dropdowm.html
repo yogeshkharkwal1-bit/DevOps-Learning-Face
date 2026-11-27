@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dropdown</title>
+</head>
+<body>
+    <form action="/action">
+
+        <!-- create option to the text  -->
+        <div>
+            <select name="profession" id="profession">
+                <option>Select your option</option>
+                <option value="stu">Student</option>
+                <option value="teacher" selected >Teacher</option>
+            </select>
+
+        </div>
+        <!-- create a range input to select the value from the given range -->
+        <div>
+            <label for="vol"> Select your range</label>
+            <input type="range" id="vol" min="0" max="100" name="volume" step="10"/>
+            <button>Submit</button>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="feedback">please write your suitable feedback</label>
+            <textarea id="feedback" name="feedback" placeholder="write your feedback here"></textarea>
+            <button>Submit</button>
+        </div>
+    </form>
+</body>
+</html>

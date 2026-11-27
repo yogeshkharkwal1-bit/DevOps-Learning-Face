@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/instastyle.css">
+</head>
+<body>
+    <div class="container">
+        <h1>This page belongs to dogs</h1>
+
+        <div class="button-group">
+            <button class="follow-btn">Follow</button>
+            <button class="message-btn">Message</button>
+        </div>
+
+        <div class="stats">
+            <span><strong><%= data.following %></strong> Following</span>
+            <span><strong><%= data.followers %></strong> Followers</span>
+        </div>
+  
+        <div class="feed">
+                <% for(const post of data.posts) { %>
+                    <div class="post-card">
+                        <img src="<%= post.image %>" alt="Post Image">
+                        <div class="post-details">
+                            <span>Likes: <strong><%= post.likes %></strong></span>
+                            <span>Comments: <strong><%= post.comments %></strong></span>
+                        </div>
+                    </div>
+                <% }; %>
+
+    </div>
+</body>
+</html>

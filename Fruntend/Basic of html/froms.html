@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- form create by html  -->
+    <form action="/action">
+        <div>
+
+            <label for="username">Username :</label>
+            <input type="text" placeholder="Enter username" id="username" name="name"/>
+
+        </div>
+        <br> 
+
+        <div>
+            <!-- label are used for uniquly identify the element or the input box  -->
+            <label for="passward">Passward :</label>
+            <input type="password" placeholder="Enter passward" id="passward" name="pass"/>
+            
+        </div>
+
+        <br> 
+        <button type="submit">Submit</button>
+
+        <!-- checkbox -->
+        <hr>
+        <div>
+            CHoise your Subjects-
+            <br>
+            <label for="english">English:</label>
+            <input type="checkbox" name="lang" id="eng"/>
+            <br>
+            <label for="hindi">Hindi :</label>
+            <input type="checkbox" name="lang" id="hindi"/>
+            <br>
+            <label for="phy">Physics:</label>
+            <input type="checkbox" id="phy" name="science" value="Phy"/>
+            <br>
+            <label for="chem">Chemistry:</label>
+            <input type="checkbox" id="chem" name="science" value="Chem"/>
+            
+        </div>
+        <br>
+        <!-- radio button -- for group the options we put the same name value to the all labels
+          -->
+        <div>
+            <label for="male">Male:</label>
+            <input type="radio" id="male" name="gender" value="Male"/>
+            <br>
+            <label for="Female">Female :</label>
+            <input type="radio" id="Female" name="gender" value="Female"/>
+            <br>
+            <label for="other">Other :</label>
+            <input type="radio" id="other" name="gender" value="Other"/>
+        </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sigma Portal | Dashboard</title>
+    <link rel="stylesheet" href="/home.css">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+    <!-- Animated background particles -->
+    <div class="bg-particles" id="particles"></div>
+
+    <!-- Floating gradient orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="main-container">
+        <!-- Header section -->
+        <header class="portal-header">
+            <div class="logo-wrapper">
+                <div class="logo-icon">Σ</div>
+                <div class="logo-text">SIGMA</div>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="nav-item active">Home</a>
+                <a href="#" class="nav-item">Projects</a>
+                <a href="#" class="nav-item">Analytics</a>
+                <a href="#" class="nav-item">Settings</a>
+            </nav>
+        </header>
+
+        <!-- Hero / status banner -->
+        <section class="hero-banner">
+            <div class="status-chip">
+                <span class="pulse-dot"></span>
+                Server Live
+            </div>
+            <h1 class="hero-title">Sigma Express Portal</h1>
+            <p class="hero-subtitle">Your server responded with HTTP 200 OK. Everything is running smoothly.</p>
+
+            <div class="quick-stats">
+                <div class="stat-card">
+                    <span class="stat-label">Protocol</span>
+                    <span class="stat-value">HTTP/GET</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Status</span>
+                    <span class="stat-value status-ok">200 OK</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Port</span>
+                    <span class="stat-value">:8000</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature grid -->
+        <section class="features-section">
+            <h2 class="section-title">Portal Features</h2>
+            <div class="feature-grid">
+                <div class="feature-card" tabindex="0">
+                    <div class="feature-icon">📊</div>
+                    <h3>Real-time Monitoring</h3>
+                    <p>Track server performance and response metrics</p>
+                </div>
+                <div class="feature-card" tabindex="0">
+                    <div class="feature-icon">⚡</div>
+                    <h3>API Gateway</h3>
+                    <p>Manage endpoints and inspect requests</p>
+                </div>
+                <div class="feature-card" tabindex="0">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Security Layer</h3>
+                    <p>Authentication and rate limiting controls</p>
+                </div>
+                <div class="feature-card" tabindex="0">
+                    <div class="feature-icon">📦</div>
+                    <h3>Data Pipeline</h3>
+                    <p>Process and visualize data flows</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call-to-action -->
+        <div class="cta-section">
+            <a href="#" class="cta-button">
+                <span>Enter Dashboard</span>
+                <span class="arrow">→</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="/js/home-bg.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+:root {
+  --bg: #16171d;;
+  --accent: #258b68;
+  --accent-dark: #197957;
+  --accent-soft: #e8f5ed;
+}
+
+.detail-page {
+  max-width: 640px;
+}

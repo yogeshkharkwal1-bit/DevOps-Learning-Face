@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f0e8">
+    <title>Index — User Database</title>
+    <link rel="stylesheet" href="/css/home.css">
+</head>
+<body>
+    <main class="dashboard">
+        <header class="topbar">
+            <a class="brand" href="/" aria-label="Index home">INDEX<span>®</span></a>
+            <span class="topbar-note">DATABASE / OVERVIEW</span>
+        </header>
+
+        <section class="hero">
+            <p class="eyebrow">A CLEAR VIEW OF YOUR DATA</p>
+            <h1>People,<br><span>in focus.</span></h1>
+            <p class="intro">A simple, considered space to keep your user directory in order.</p>
+        </section>
+
+        <section class="overview" aria-labelledby="overview-title">
+            <div class="overview-heading">
+                <p class="eyebrow" id="overview-title">YOUR DATABASE</p>
+                <span class="status"><span class="status-dot"></span> LIVE OVERVIEW</span>
+            </div>
+            <div class="count-card">
+                <div>
+                    <p class="count-label">TOTAL USERS</p>
+                    <p class="count-value"><%= count %></p>
+                </div>
+                <span class="count-mark" aria-hidden="true">↗</span>
+            </div>
+        </section>
+
+        <nav class="actions" aria-label="Database actions">
+            <a class="action-card action-primary" href="/user">
+                <span class="action-index">01 / DIRECTORY</span>
+                <span class="action-title">View all users</span>
+                <span class="action-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="action-card action-secondary" href="/newuser">
+                <span class="action-index">02 / NEW RECORD</span>
+                <span class="action-title">Add a user</span>
+                <span class="action-arrow" aria-hidden="true">↗</span>
+            </a>
+        </nav>
+
+        <footer class="page-footer">
+            <span>USER DATABASE</span>
+            <span>BUILT FOR CLARITY · 2026</span>
+        </footer>
+    </main>
+</body>
+</html>
