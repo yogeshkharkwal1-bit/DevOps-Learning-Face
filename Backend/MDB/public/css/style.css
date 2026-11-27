@@ -1,0 +1,258 @@
+/* ---------- Tokens ---------- */
+:root {
+  --canvas: #F1F3FA;
+  --surface: #FFFFFF;
+  --ink: #19183B;
+  --muted: #6E6D8E;
+  --line: #E2E4F0;
+  --accent: #3D5AFE;
+  --accent-ink: #FFFFFF;
+  --accent-soft: #E8ECFF;
+  --danger: #D92D4A;
+  --danger-soft: #FDE8EC;
+  --display: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
+  --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #0E0E1F;
+    --surface: #17172E;
+    --ink: #EDEDFA;
+    --muted: #9A99BD;
+    --line: #2A2A48;
+    --accent: #7C8CFF;
+    --accent-ink: #0E0E1F;
+    --accent-soft: #232550;
+    --danger: #FF6B85;
+    --danger-soft: #3A1B26;
+  }
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1rem;
+  line-height: 1.5;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.shell {
+  max-width: 620px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--surface);
+  border-inline: 1px solid var(--line);
+}
+
+/* ---------- Top bar ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.topbar h1 {
+  margin-right: auto;
+  font-family: var(--display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.back {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  margin-left: -8px;
+  border-radius: 50%;
+  color: var(--ink);
+}
+.back:hover { background: var(--accent-soft); color: var(--accent); }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: 600 0.95rem var(--body);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.12s, filter 0.12s;
+}
+.btn:hover { filter: brightness(1.08); }
+.btn:active { transform: scale(0.97); }
+
+.btn-quiet {
+  background: transparent;
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.btn-quiet:hover { background: var(--accent-soft); filter: none; }
+
+.icon {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------- Avatar ---------- */
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: hsl(var(--h, 230) 55% 36%);
+  color: #fff;
+  font: 700 1.2rem var(--display);
+  user-select: none;
+}
+.avatar.blank { background: var(--muted); }
+
+/* ---------- Feed ---------- */
+.post {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.post-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+}
+.name { font-weight: 700; overflow-wrap: anywhere; }
+.when { margin-left: auto; color: var(--muted); font-size: 0.85rem; }
+
+.to { color: var(--muted); font-size: 0.9rem; overflow-wrap: anywhere; }
+.to b { color: var(--accent); font-weight: 600; }
+
+.text {
+  margin-top: 6px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.actions { display: flex; gap: 4px; margin: 10px 0 0 -10px; }
+.actions form { display: inline; }
+
+.act {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font: 500 0.875rem var(--body);
+  text-decoration: none;
+  cursor: pointer;
+}
+.act:hover { background: var(--accent-soft); color: var(--accent); }
+.act-danger:hover { background: var(--danger-soft); color: var(--danger); }
+
+.empty { padding: 72px 28px; text-align: center; }
+.empty h2 { margin-bottom: 6px; font-family: var(--display); font-size: 1.5rem; }
+.empty p { margin-bottom: 20px; color: var(--muted); }
+
+.fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: none;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-ink);
+  box-shadow: 0 6px 20px rgba(61, 90, 254, 0.35);
+}
+.fab .icon { width: 26px; height: 26px; stroke-width: 2.2; }
+
+/* ---------- Compose / edit ---------- */
+.compose {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 12px;
+  padding: 20px;
+}
+
+.compose form { display: grid; gap: 16px; }
+
+.field { display: grid; gap: 6px; }
+.field label { color: var(--muted); font-size: 0.875rem; font-weight: 600; }
+
+.input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--canvas);
+  color: inherit;
+  font: inherit;
+}
+.input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.input::placeholder { color: var(--muted); }
+textarea.input { min-height: 150px; resize: vertical; }
+
+.handle { position: relative; }
+.handle span {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-weight: 700;
+}
+.handle .input { padding-left: 34px; }
+
+.form-actions { display: flex; align-items: center; gap: 10px; padding-top: 4px; }
+
+.context { color: var(--muted); font-size: 0.95rem; overflow-wrap: anywhere; }
+.context strong { color: var(--ink); }
+.context b { color: var(--accent); font-weight: 600; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 640px) {
+  .shell { border-inline: 0; }
+  .topbar .btn { display: none; }
+  .fab { display: grid; }
+  .post, .compose { padding-inline: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
